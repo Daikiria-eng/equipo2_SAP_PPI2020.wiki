@@ -1,5 +1,5 @@
 # Espina de pescado 
-![](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/Captura.PNG?raw=true)
+.
 ## expectativa
 En la cuarentena se espera que las personas, encuentren un modo de abastecerse, con una comunicación virtual y acceso domiciliario. Además de facilitar el abastecimiento, brinda la posibilidad de estar al tanto de las noticias, con respecto a la cuarentena; para eludir problemas en donde las personas, por determinada situación, están desinformadas. Es un proyecto muy benéfico, no sólo en la cuarentena, puesto que se puede implementar después de esta; la diferencia es que será accesible, por simple comodidad. 
 ## Problemática
