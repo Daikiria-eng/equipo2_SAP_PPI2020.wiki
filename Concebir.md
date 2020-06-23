@@ -8,3 +8,4 @@ Durante la cuarentena, no es posible salir, o tener un _necesario_ contacto con 
 Esta página proporcionará los contactos necesarios, para los diferentes negocios locales, los cuales dan la posibilidad de abastecerse; entonces no será una estricta necesidad salir a la calle, y realizar las distintas compras, debido a que esta página está organizada teniendo en cuenta los distintos sectores. Y si hay algo importante que saber sobre la situación, no habrá mucha dificultad, aquí habrá una sección dedicada a las noticias. 
 ## Identificación de interesados
 Esto no sólo beneficiaría a los civiles que están en confinamiento, esto también se encuentra benéfico para los dueños de algún tipo de negocio local, ya que esto sería una especie de publicidad para su labor; entonces estas gentes cumplen su papel como interesados.
+![características](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/bene.PNG?raw=true)
