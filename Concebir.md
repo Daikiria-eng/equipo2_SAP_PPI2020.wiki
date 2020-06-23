@@ -9,3 +9,4 @@ Esta página proporcionará los contactos necesarios, para los diferentes negoci
 ## Identificación de interesados
 Esto no sólo beneficiaría a los civiles que están en confinamiento, esto también se encuentra benéfico para los dueños de algún tipo de negocio local, ya que esto sería una especie de publicidad para su labor; entonces estas gentes cumplen su papel como interesados.
 ![características](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/bene.PNG?raw=true)
+![Tabla de autoridad](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/poder.PNG?raw=true)
