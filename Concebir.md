@@ -21,3 +21,26 @@ Esto no sólo beneficiaría a los civiles que están en confinamiento, esto tamb
 
 ![Validación, y firmas de los diferentes usuarios](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/vlidu.PNG?raw=true)
 
+<table>
+  <tr>
+    <th>Hoy</th>
+    <th>Mañana</th>
+    <th>Viernes</th>
+  </tr>
+  <tr>
+    <td>Soleado</td>
+    <td>Mayormente soleado</td>
+    <td>Parcialmente nublado</td>
+  </tr>
+  <tr>
+    <td>19°C</td>
+    <td>17°C</td>
+    <td>12°C</td>
+  </tr>
+  <tr>
+    <td>E 13 km/h</td>
+    <td>E 11 km/h</td>
+    <td>S 16 km/h</td>
+  </tr>
+</table>
+
