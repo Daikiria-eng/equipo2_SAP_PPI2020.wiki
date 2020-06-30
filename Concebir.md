@@ -1,4 +1,5 @@
-# Espina de pescado 
+# RANK
+## Espina de pescado 
 ![Estructura espina de percao](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/pescao.png?raw=true)
 ## expectativa
 Durante el confinamiento, las necesarias salidas son en buena medida restringidas, lo que dificulta que las personas realicen el debido abastecimiento; entonces vamos a solucionar el problema con este aplicativo. Las personas realizarán diferentes pedidos que le beneficiaran, y nosotros actuaremos con el el domicilio.
@@ -35,3 +36,21 @@ Esto beneficia específicamente a los ciudadanos, puesto que son ellos quienes s
     <td>S 16 km/h</td>
   </tr>
 </table>
+<table>
+   <tr>
+     <td></td>
+     <td>y</td>
+     <td>esto</td>
+     <td>pa</td>
+     <td>que</td>
+     <td>?</td>
+   </tr>
+   <tr>
+     <td>qué</td>
+     <td>hacemos</td>
+     <td>con</td>
+     <td>esto</td>
+     <td>?</td>
+     <td>XD</td>
+   </td>
+</table> 
