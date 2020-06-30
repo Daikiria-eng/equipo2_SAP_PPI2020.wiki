@@ -1,6 +1,6 @@
 # Espina de pescado 
 
-![Dificultad de abastecimiento ](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/pescado.png?raw=true)
+
 
 ## expectativa
 En la cuarentena se espera que las personas, encuentren un modo de abastecerse, con una comunicación virtual y acceso domiciliario. Además de facilitar el abastecimiento, brinda la posibilidad de estar al tanto de las noticias, con respecto a la cuarentena; para eludir problemas en donde las personas, por determinada situación, están desinformadas. Es un proyecto muy benéfico, no sólo en la cuarentena, puesto que se puede implementar después de esta; la diferencia es que será accesible, por simple comodidad. 
@@ -11,15 +11,11 @@ Esta página proporcionará los contactos necesarios, para los diferentes negoci
 ## Identificación de interesados
 Esto no sólo beneficiaría a los civiles que están en confinamiento, esto también se encuentra benéfico para los dueños de algún tipo de negocio local, ya que esto sería una especie de publicidad para su labor; entonces estas gentes cumplen su papel como interesados.
 
-![características](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/bene.PNG?raw=true)
 
 ## Tabla de autoridad
 
-![Tabla de autoridad](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/poder.PNG?raw=true)
 
 ## Validación de usuarios
-
-![Validación, y firmas de los diferentes usuarios](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/vlidu.PNG?raw=true)
 
 <table>
   <tr>
