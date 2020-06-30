@@ -1,5 +1,5 @@
 # Cuarentena a domicilio
-En este confinamiento se nos complica salir, no sólo por el hecho de contagiarnos, también se ve implicado el ámbito legal. Por eso, esta página nos brinda la posibilidad de abastecernos, sin salir a la calle; aquí están agrupados, los diferentes negocios locales que brindan servicio a domicilio; de tal manera, la posibilidad de contagio se resude, ya que esto conlleva un mayor aseo. 
+En cuarentena se dificulta salir, cosa que es realmente importante en lo que al abastecimiento respecta; entonces este aplicativo sería la solución. Nosotros brindamos el servicio a domicilio, en diferentes productos importantes que cumplen una función dentro del hogar. la labor consta de realizar el pedido a través de la misma página, y estar a la espera de nuestra respuesta.
 ### Integrantes
 * Leidy Becerra Arboleda
 * Maria Camila Galeano Muñoz
