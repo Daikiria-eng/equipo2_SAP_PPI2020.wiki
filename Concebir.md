@@ -10,6 +10,6 @@ Esto beneficia específicamente a los ciudadanos, puesto que son ellos quienes s
 Este aplicativo web, proporciona a las personas las forma de tener sostén en medio de esta cuarentena, en lo que a los productos convencionales respecta; entonces, cuando alguien tenga la necesidad de comprar determinado producto, pero exista un obstáculo para acceder a este, puede realizar un pedido y nosotros hacemos la entrega a domicilio.    
 ![Tabla visionaria](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/tablvsn.PNG?raw=true)
 ## Tabla de autoridad
-![Indicaciones autoritarias](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/tabla%20de%20autoridad.png?raw=true)
+![Indicaciones autoritarias](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/tableautoridad.png?raw=true)
 ## Validación de usuarios</center>
 ![Validación de usuarios](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/vlidu.PNG?raw=true)
