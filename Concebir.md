@@ -13,3 +13,22 @@ Este aplicativo web, proporciona a las personas las forma de tener sostén en me
 ![Indicaciones autoritarias](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/tableautoridad.png?raw=true)
 ## Validación de usuarios</center>
 ![Validación de usuarios](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/vlidu.PNG?raw=true)
+<div>
+<div class="container">
+ <p><h2>Historias de usuario</h2></p>
+  <p><ol> 
+   <li>como usuario me gustaría indicar la marca de los productos que escogeré</li>
+   <li>como usuario, me gustaría obtener la información del lugar del cual son entregados los productos, así tendré la posibilidad de comunicar 
+   diferentes 
+   situaciones</li>
+   <li>como usuario me gustaría tener la posibilidad de calificar los servicios que se me han sido prestados, para informar a las demás personas mi 
+   opinión.
+   <li>como usuario quiero tener la posibilidad de controlar toda la información de mi cuenta… (historial, contraseña, cancelar cuenta, cambiar correo 
+   electrónico)</li>
+   <li>como usuario me gustaría escoger el horario de entrega de mi producto, y estar informado en todo lo que a ese mismo tiempo respecta</li>
+   <li>como usuario me gustaría tener acceso a la ubicación de una mapa de mi pedido</li>
+   <li>como usuario me gustaría realizar diferentes paquetes de productos, para simplemente hacer el pedido después, y poder modificarlo frente a 
+   posibles
+   situaciones</ol>
+ </ul></p>
+</div>
