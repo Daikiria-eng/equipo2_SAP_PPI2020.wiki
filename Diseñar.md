@@ -25,3 +25,6 @@
    situaciones</ol>
  </ul></p>
 </div>
+<h2>Historias de usuario</h2>
+
+![mapa de historias de usuario](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/historias_mapa.png?raw=true)
