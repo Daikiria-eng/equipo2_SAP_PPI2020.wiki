@@ -4,8 +4,90 @@
 ## Definición del problema
 Durante el confinamiento, las necesarias salidas son en buena medida restringidas, lo que dificulta que las personas realicen el debido abastecimiento; entonces vamos a solucionar el problema con este aplicativo. Las personas realizarán diferentes pedidos que le beneficiaran no solo a ellos, sino también a los dueños de los abarrotes, y nosotros actuaremos con el el domicilio.
 Durante la cuarentena, no es posible salir, o tener un _necesario_ contacto con el exterior, en consecuencia, se nos hace difícil la forma de abastecernos, o tener la posibilidad de acceder a algún producto que estemos necesitando en cierta situación.
-## Identificación de interesados
-Esto beneficia específicamente a los ciudadanos, puesto que son ellos quienes se han de abastecer; pero encima de esto, beneficia a los dueños de los abarrotes, ya que son ellos quienes proveen los productos.
+## Definición de interesados
+<div class="container">
+ <table>
+  <tr>
+   <td>Nombre</td>
+   <td>Pueblo</td>
+  </tr>
+  <tr>
+   <td>funcioón</td>
+   <td>usuario</td>
+  </tr>
+  <tr>
+   <td>Relevancia</td>
+   <td>alta</td>
+  </tr>
+  <tr>
+   <td>Rol en el sistema</td>
+   <td>Beneficiado de domicilio</td>
+  </tr>
+  <tr>
+   <td>Contacto</td>
+   <td>Correo@electrónico.com o usuario de facebook</td>
+  </tr>
+  <tr>
+   <td>Responsabilidades</td>
+   <td>Realizar los pedidos de los domicilios, según los productos que necesite</td>
+  </tr>
+  <tr>
+   <td>Conocimientos</td>
+   <td>A pesar de que el aplicativo es muy intuitivo, el usuario debe tener cierto dominio en las plataformas web</td>
+  </tr>
+  <tr>
+   <td>Disponibilidad</td>
+   <td>Depende del usuario</td>
+  </tr>
+  <tr>
+   <td>Objetivos</td>
+   <td>Es el usuario final por lo tanto necesita el sistema lo más pronto
+   posible, debe poseer facilidad de operación y cumplir con los
+   requisitos propuestos.</td>
+  </tr>
+ </table>
+ <table>
+  <tr>
+   <td>Nombre</td>
+   <td>Dueños</td>
+  </tr>
+  <tr>
+   <td>funcioón</td>
+   <td>Proveedor</td>
+  </tr>
+  <tr>
+   <td>Relevancia</td>
+   <td>alta</td>
+  </tr>
+  <tr>
+   <td>Rol en el sistema</td>
+   <td>Proveedor de los productos</td>
+  </tr>
+  <tr>
+   <td>Contacto</td>
+   <td>Correo@electrónico.com o usuario de facebook</td>
+  </tr>
+  <tr>
+   <td>Responsabilidades</td>
+   <td>Proporcionar los productos solicitados</td>
+  </tr>
+  <tr>
+   <td>Conocimientos</td>
+   <td>Debe tener dominio de plataformas web</td>
+  </tr>
+  <tr>
+   <td>Disponibilidad</td>
+   <td>dentro del horario de trabajo, depende del usuario</td>
+  </tr>
+  <tr>
+   <td>Objetivos</td>
+   <td>Es el usuario final por lo tanto necesita el sistema lo más pronto
+   posible, debe poseer facilidad de operación y cumplir con los
+   requisitos propuestos.</td>
+  </tr>
+</table>
+</div>
+
 ## Visión del producto
 ![Indicaciones autoritarias](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/tableautoridad.png?raw=true)
 Este aplicativo web, proporciona a las personas las forma de tener sostén en medio de esta cuarentena, en lo que a los productos convencionales respecta; entonces, cuando alguien tenga la necesidad de comprar determinado producto, pero exista un obstáculo para acceder a este, puede realizar un pedido y nosotros hacemos la entrega a domicilio.    
