@@ -12,7 +12,7 @@
  ellos, sino también a los dueños de los abarrotes, y nosotros actuaremos con el el domicilio.
  Durante la cuarentena, no es posible salir, o tener un _necesario_ contacto con el exterior, en consecuencia, se nos hace difícil la forma de 
  abastecernos, o tener la posibilidad de acceder a algún producto que estemos necesitando en cierta situación.</p>
- <h2>Definición##  de interesados</h2>
+ <h2>Definición de interesados</h2>
  <table>
    <tr>
     <td>Nombre</td>
@@ -102,11 +102,34 @@
  <p>Este aplicativo web, proporciona a las personas las forma de tener sostén en medio de esta cuarentena, en lo que a los productos convencionales 
  respecta; entonces, cuando alguien tenga la necesidad de comprar determinado producto, pero exista un obstáculo para acceder a este, puede realizar un 
  pedido y nosotros hacemos la entrega a domicilio.</p> 
- <p>
-
- ![Tabla visionaria](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/tablvsn.PNG?raw=true)
-
- </p>
+ <table>
+  <tr>
+   <td><h3>visión</h3></td>
+   <td>Debido a la situación de encierro en el cual debemos participar, se 
+   nos dificulta la accesibilidad a los distintos recursos de los 
+   diferentes tipos de negocios locales; por esto, decidimos plantear una 
+   solución a esta situación, creando un aplicativo web, en el cual podemos 
+   realizar un pedido, que será entregado a domicilio, por nosotros 
+   mismos</td>
+  </tr>
+  <tr>
+   <td><h3>Grupo objetivo</h3> <p>El grupo de beneficiados, serán todos los 
+   ciudadanos de San Antonio de Prado, puesto que es a ellos, a quienes se 
+   les brindará el servicio</p></td>
+   <td><h3>Necesidades</h3><p>En plena cuarentena, se oresentan muchas 
+   dificultades para el abastecimiento, afortunadamente hay ciertos 
+   negocios locales que permiten esto; pero gracias a que no se puede salir 
+   a las calles, nosotros vamos a brindar a las personas.</p></td>
+  </tr>
+  <tr>
+   <td><h3>Características</h3><p>En la plágina se encontrarán diferentes 
+   maneras de realizar pedidos a domicilio; e incluso, especificar sus 
+   preferencias sobre los productos</p></td>
+   <td><h3>Beneficios</h3><p>Les brindamos a las personas una manera de 
+   abastecimiento en esta confinamiento, ya que no se puede salir con la 
+   frecuencia necesaria</p></td>
+  </tr>
+ </table>
  <h2>Validación de usuarios</h2>
  <p>
 
