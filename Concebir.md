@@ -93,12 +93,11 @@
     requisitos propuestos.</td>
    </tr>
  </table>
- <h2>Visión del producto</h2>
- <p>
 
  ![Indicaciones autoritarias](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/tableautoridad.png?raw=true)
+ 
+ <h2>Visión del producto</h2>
 
- </p>
  <p>Este aplicativo web, proporciona a las personas las forma de tener sostén en medio de esta cuarentena, en lo que a los productos convencionales 
  respecta; entonces, cuando alguien tenga la necesidad de comprar determinado producto, pero exista un obstáculo para acceder a este, puede realizar un 
  pedido y nosotros hacemos la entrega a domicilio.</p> 
