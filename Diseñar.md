@@ -21,7 +21,22 @@
    <li>como usuario me gustaría realizar diferentes paquetes de productos, para simplemente hacer el pedido después, y poder modificarlo frente a 
    posibles
    situaciones</ol>
- </ul></p>
+ </ol></p>
+ <p><h2>Criterios de aceptación</h2></p>
+ <p><ol>
+   <li>El usuario, dispone de un apartado donde podrá anunciar las especificaciones de su producto; <em><strong>en el caso de que estas nos sean 
+   designadas</strong></em>, se le 
+   será(n) entregado(s) el(los) que más se acoplen a la situación del cliente (por ejemplo, la distancia del abarrote)</li>
+   <li>El usuario dispone de un apartado donde podrá especificar el abarrote deseado, cuya información será confirmada previo al domicilio; <strong><em> 
+   En caso de que esta no sea especificada, el cliente recibirá un informe de esto, antes del sevicio</strong></em></li>
+   <li>El usuario tendrá la posibilidad de calificar, comentar, reclamar y sugerir, en un apartado, después de ser beneficiado por el servicio</li>
+   <li>El usuario, deberá identificarse o registrarse, antes de realizar un pedido; <strong><em>De lo contrario,</em></strong> no podrá acceder al 
+   servicio. (Esto se hace con el fin de evitar malentendidos, y/o disgustos)</li>
+   <li>El usuario tiene la posibilidad de indicar en que horario desea recibir el domicilio, <strong>en el caso de que no sea posible</strong> recibirlo 
+   en ese horario, se le será informado. <strong><em>Si este no es indicado</em></strong> el servicio sería ejecutado en el menor tiempo posible</li>
+   <li>El usuario tendrá la posibilidad de informarse donde se encuentra su pedido en curso, mediante la función de compartir ubicación. Esta función, 
+   estará activa por defecto</li>
+   <li>El usuario dispone de un apartado para crear carritos de productos, donde podrá hacer su pedido en cualquier momento</li>
 </div>
 <h2>Historias de usuario</h2>
 
