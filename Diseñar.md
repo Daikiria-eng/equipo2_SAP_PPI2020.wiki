@@ -39,5 +39,3 @@
    <li>El usuario dispone de un apartado para crear carritos de productos, donde podrá hacer su pedido en cualquier momento</li>
 </div>
 <h2>Historias de usuario</h2>
-
-![mapa de historias de usuario](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/mpas_historias_de_usuario.png?raw=true)
