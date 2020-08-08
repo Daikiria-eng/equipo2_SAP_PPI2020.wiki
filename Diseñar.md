@@ -38,4 +38,4 @@
    estará activa por defecto</li>
    <li>El usuario dispone de un apartado para crear carritos de productos, donde podrá hacer su pedido en cualquier momento</li>
 </div>
-<h2>Historias de usuario</h2>
+<h2>Mapas de historias de usuario</h2>
