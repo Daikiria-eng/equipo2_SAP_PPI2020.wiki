@@ -38,4 +38,65 @@
    estará activa por defecto</li>
    <li>El usuario dispone de un apartado para crear carritos de productos, donde podrá hacer su pedido en cualquier momento</li>
 </div>
-<h2>Mapas de historias de usuario</h2>
+<div class="container">
+ <p><h2>Mapas de historias de usuario</h2></p>
+ <p>
+  
+ ![Mapa de historias de tareas]()
+
+ </p>
+ <p><h2>Flujo de tareas<br>(Historias de usuario)</br></h2></p>
+ <p>
+
+ ![Mapa historia de usuario N°1]()
+
+ </p>
+ <p>1. Como usuario me gustaría indicar la marca de los productos que escogeré</p>
+ <p>
+ 
+ ![Mapa historia de usuario N°2]()
+
+ </p>
+ <p>2. Como usuario, me gustaría obtener la información del lugar del cual son entregados los productos, así tendré la posibilidad de comunicar 
+ diferentes situaciones</p>
+ <p>
+
+ ![Mapa historia de usuario N°3]()
+ 
+ </p>
+ <p>.3 Como usuario me gustaría tener la posibilidad de calificar los servicios que se me han sido prestados, para informar a las demás personas mi 
+ opinión.</p>
+ <p>
+
+ ![Mapa historia de usuario N°4]()
+
+ </p>
+ <p>4. Como usuario quiero tener la posibilidad de controlar toda la información de mi cuenta… (historial, contraseña, cancelar cuenta, cambiar correo 
+ electrónico)</p>
+ <p>
+
+ ![Mapa historia de usuario N°5]()
+
+
+ </p>
+ <p>5. Como usuario me gustaría escoger el horario de entrega de mi producto, y estar informado en todo lo que a ese mismo tiempo respecta</p>
+ <p>
+
+ ![Mapa historia de usuario N°]()
+
+ </p>
+ <p>6. Como usuario me gustaría tener acceso a la ubicación de una mapa de mi pedido</p>
+ <p>
+
+ ![Mapa historia de usuario N°]()
+
+ </p>
+ <p>7. Como usuario me gustaría realizar diferentes paquetes de productos, para simplemente hacer el pedido después, y poder modificarlo frente a 
+ posibles 
+ situaciones</p>
+ <p>
+
+ ![Mapa historia de usuario N°]()
+
+ </p>
+</div>
