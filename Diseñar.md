@@ -39,6 +39,12 @@
    <li>El usuario dispone de un apartado para crear carritos de productos, donde podrá hacer su pedido en cualquier momento</li>
 </div>
 <div class="container">
+ <p><h2>Mapa de objetos<br>(Metodología OOUX)</br></h2></p>
+ <p>
+ 
+ ![Metodología OOUX]()
+ 
+ <p>
  <p><h2>Mapas de historias de usuario</h2></p>
  <p>
   
