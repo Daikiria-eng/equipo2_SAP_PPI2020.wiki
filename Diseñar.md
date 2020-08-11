@@ -42,53 +42,48 @@
  <p><h2>Mapas de historias de usuario</h2></p>
  <p>
   
- ![Mapa de historias de tareas]()
+ ![Mapa de historias de tareas](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/fluji_de_seguridad.png?raw=true)
 
  </p>
  <p><h2>Flujo de tareas<br>(Historias de usuario)</br></h2></p>
- <p>
-
- ![Mapa historia de usuario N°1]()
-
- </p>
  <p>1. Como usuario me gustaría indicar la marca de los productos que escogeré</p>
  <p>
- 
- ![Mapa historia de usuario N°2]()
+
+ ![Mapa historia de usuario N°1](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/1hdu.png?raw=true)
 
  </p>
  <p>2. Como usuario, me gustaría obtener la información del lugar del cual son entregados los productos, así tendré la posibilidad de comunicar 
  diferentes situaciones</p>
  <p>
 
- ![Mapa historia de usuario N°3]()
+ ![Mapa historia de usuario N°2](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/2hdu.png?raw=true)
  
  </p>
  <p>.3 Como usuario me gustaría tener la posibilidad de calificar los servicios que se me han sido prestados, para informar a las demás personas mi 
  opinión.</p>
  <p>
 
- ![Mapa historia de usuario N°4]()
+ ![Mapa historia de usuario N°3](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/3hdu.png?raw=true)
 
  </p>
  <p>4. Como usuario quiero tener la posibilidad de controlar toda la información de mi cuenta… (historial, contraseña, cancelar cuenta, cambiar correo 
  electrónico)</p>
  <p>
 
- ![Mapa historia de usuario N°5]()
+ ![Mapa historia de usuario N°4](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/4hdu.png?raw=true)
 
 
  </p>
  <p>5. Como usuario me gustaría escoger el horario de entrega de mi producto, y estar informado en todo lo que a ese mismo tiempo respecta</p>
  <p>
 
- ![Mapa historia de usuario N°]()
+ ![Mapa historia de usuario N°5](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/5hdu.png?raw=true)
 
  </p>
  <p>6. Como usuario me gustaría tener acceso a la ubicación de una mapa de mi pedido</p>
  <p>
 
- ![Mapa historia de usuario N°]()
+ ![Mapa historia de usuario N°6](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/6hdu.png?raw=true)
 
  </p>
  <p>7. Como usuario me gustaría realizar diferentes paquetes de productos, para simplemente hacer el pedido después, y poder modificarlo frente a 
@@ -96,7 +91,7 @@
  situaciones</p>
  <p>
 
- ![Mapa historia de usuario N°]()
+ ![Mapa historia de usuario N°7](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/7hdu.png?raw=true)
 
  </p>
 </div>
