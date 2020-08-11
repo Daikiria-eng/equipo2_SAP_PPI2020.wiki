@@ -42,7 +42,7 @@
  <p><h2>Mapa de objetos<br>(Metodología OOUX)</br></h2></p>
  <p>
  
- ![Metodología OOUX]()
+ ![Metodología OOUX](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/OOUX.png?raw=true)
  
  <p>
  <p><h2>Mapas de historias de usuario</h2></p>
