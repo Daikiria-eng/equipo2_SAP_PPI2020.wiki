@@ -24,18 +24,32 @@
    En caso de que esta no sea especificada, el cliente recibirá un informe de esto, antes del sevicio</strong></em></li>
    </ul></li>
    <li>como usuario me gustaría tener la posibilidad de calificar los servicios que se me han sido prestados, para informar a las demás personas mi 
-   opinión.
+   opinión.<ul> 
+  <li>El usuario tendrá la posibilidad de calificar, comentar, reclamar y sugerir, en un apartado, después de ser beneficiado por el servicio
+  </ul></li>
    <li>como usuario quiero tener la posibilidad de controlar toda la información de mi cuenta… (historial, contraseña, cancelar cuenta, cambiar correo 
-   electrónico)</li>
-   <li>como usuario me gustaría escoger el horario de entrega de mi producto, y estar informado en todo lo que a ese mismo tiempo respecta</li>
-   <li>como usuario me gustaría tener acceso a la ubicación de una mapa de mi pedido</li>
+   electrónico)<ul>
+  <li>El usuario, deberá identificarse o registrarse, antes de realizar un pedido; <strong><em>De lo contrario,</em></strong> no podrá acceder al 
+   servicio. (Esto se hace con el fin de evitar malentendidos, y/o disgustos)
+  </ul></li>
+   <li>como usuario me gustaría escoger el horario de entrega de mi producto, y estar informado en todo lo que a ese mismo tiempo respecta<ul>
+   <li>EEl usuario tiene la posibilidad de indicar en que horario desea recibir el domicilio, <strong>en el caso de que no sea posible</strong> recibirlo 
+   en ese horario, se le será informado. <strong><em>Si este no es indicado</em></strong> el servicio sería ejecutado en el menor tiempo posible
+</ul></li>
+   <li>como usuario me gustaría tener acceso a la ubicación de una mapa de mi pedido<ul>
+ <li> El usuario tendrá la posibilidad de informarse donde se encuentra su pedido en curso, mediante la función de compartir ubicación. Esta función, 
+   estará activa por defecto
+  </ul></li>
    <li>como usuario me gustaría realizar diferentes paquetes de productos, para simplemente hacer el pedido después, y poder modificarlo frente a 
    posibles
-   situaciones</ol>
+   situaciones <ul>
+   <li> El usuario dispone de un apartado para crear carritos de productos, donde podrá hacer su pedido en cualquier momento
+  </ul></ol>
  </ol></p>
  <p><h2>Criterios de aceptación</h2></p>
  <p><ol>
-   <li></li>
+   <li>El usuario, dispone de un apartado donde podrá anunciar las especificaciones de su producto; <em><strong>en el caso de que estas nos sean 
+   designadas</li>
    <li>El usuario dispone de un apartado donde podrá especificar el abarrote deseado, cuya información será confirmada previo al domicilio; <strong><em> 
    En caso de que esta no sea especificada, el cliente recibirá un informe de esto, antes del sevicio</strong></em></li>
    <li>El usuario tendrá la posibilidad de calificar, comentar, reclamar y sugerir, en un apartado, después de ser beneficiado por el servicio</li>
