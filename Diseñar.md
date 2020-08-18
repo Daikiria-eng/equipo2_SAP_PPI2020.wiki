@@ -4,6 +4,8 @@
  <p><h3><a target="_blank" href="https://marvelapp.com/prototype/12863dj9">MarvelApp</a></h3></p>
  <p><h2>Prototipo mediana fidelidad</h2></p>
  <p><h3><a href="https://marvelapp.com/prototype/680cb89" target="_blank">MarvelApp</a></h3></p>
+ <p><h2>Prototipo alta fidelidad</h2></p>
+ <h3><a href="https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/tree/master/prototype_high_loyalty">HTML</a></h3>
 </div>
 <div class="container">
  <p><h2>Historias de usuario</h2></p>
