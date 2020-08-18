@@ -33,7 +33,7 @@
    servicio. (Esto se hace con el fin de evitar malentendidos, y/o disgustos)
   </ul></li>
    <li>como usuario me gustaría escoger el horario de entrega de mi producto, y estar informado en todo lo que a ese mismo tiempo respecta<ul>
-   <li>EEl usuario tiene la posibilidad de indicar en que horario desea recibir el domicilio, <strong>en el caso de que no sea posible</strong> recibirlo 
+   <li>El usuario tiene la posibilidad de indicar en que horario desea recibir el domicilio, <strong>en el caso de que no sea posible</strong> recibirlo 
    en ese horario, se le será informado. <strong><em>Si este no es indicado</em></strong> el servicio sería ejecutado en el menor tiempo posible
 </ul></li>
    <li>como usuario me gustaría tener acceso a la ubicación de una mapa de mi pedido<ul>
