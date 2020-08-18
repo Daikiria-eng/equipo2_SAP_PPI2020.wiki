@@ -10,10 +10,19 @@
 <div class="container">
  <p><h2>Historias de usuario</h2></p>
   <p><ol> 
-   <li>como usuario me gustaría indicar la marca de los productos que escogeré</li>
+   <li>como usuario me gustaría indicar la marca de los productos que escogeré
+   <ul>
+    <li>El usuario, dispone de un apartado donde podrá anunciar las especificaciones de su producto; <em><strong>en el caso de que estas nos sean 
+   designadas</strong></em>, se le 
+   será(n) entregado(s) el(los) que más se acoplen a la situación del cliente (por ejemplo, la distancia del abarrote)</li>
+   </ul></li>
    <li>como usuario, me gustaría obtener la información del lugar del cual son entregados los productos, así tendré la posibilidad de comunicar 
    diferentes 
-   situaciones</li>
+   situaciones
+   <ul>
+    <li>El usuario dispone de un apartado donde podrá especificar el abarrote deseado, cuya información será confirmada previo al domicilio; <strong><em> 
+   En caso de que esta no sea especificada, el cliente recibirá un informe de esto, antes del sevicio</strong></em></li>
+   </ul></li>
    <li>como usuario me gustaría tener la posibilidad de calificar los servicios que se me han sido prestados, para informar a las demás personas mi 
    opinión.
    <li>como usuario quiero tener la posibilidad de controlar toda la información de mi cuenta… (historial, contraseña, cancelar cuenta, cambiar correo 
@@ -26,9 +35,7 @@
  </ol></p>
  <p><h2>Criterios de aceptación</h2></p>
  <p><ol>
-   <li>El usuario, dispone de un apartado donde podrá anunciar las especificaciones de su producto; <em><strong>en el caso de que estas nos sean 
-   designadas</strong></em>, se le 
-   será(n) entregado(s) el(los) que más se acoplen a la situación del cliente (por ejemplo, la distancia del abarrote)</li>
+   <li></li>
    <li>El usuario dispone de un apartado donde podrá especificar el abarrote deseado, cuya información será confirmada previo al domicilio; <strong><em> 
    En caso de que esta no sea especificada, el cliente recibirá un informe de esto, antes del sevicio</strong></em></li>
    <li>El usuario tendrá la posibilidad de calificar, comentar, reclamar y sugerir, en un apartado, después de ser beneficiado por el servicio</li>
