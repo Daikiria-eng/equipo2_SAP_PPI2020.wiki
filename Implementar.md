@@ -40,3 +40,5 @@
 		</td>
 	</tr>
 </table>
+-Abarrotero: direccion nombre
+-productos: actualizacion de los productos
