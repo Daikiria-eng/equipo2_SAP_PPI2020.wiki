@@ -3,7 +3,7 @@
  <h2>Espina de pescado</h2> 
  <p>
 
- ![Estructura espina de percao](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/pescao.png?raw=true)
+ ![Estructura espina de percao](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/documentacion/pescao.png)
 
  </p>
  <h2>Definición del problema</h2>
@@ -94,7 +94,7 @@
    </tr>
  </table>
 
- ![Indicaciones autoritarias](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/tableautoridad.png?raw=true)
+ ![Indicaciones autoritarias](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/documentacion/tableautoridad.png)
  
  <h2>Visión del producto</h2>
 
@@ -132,7 +132,7 @@
  <h2>Validación de usuarios</h2>
  <p>
 
- ![Validación de usuarios](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/vlidu.PNG?raw=true)
+ ![Validación de usuarios](https://github.com/Daikiria-eng/equipo2_SAP_PPI2020/blob/master/documentacion/vlidu.PNG)
 
  </p>
 </div>
