@@ -80,7 +80,7 @@
 	<tr>
 	<tr>
 		<th>Objetivo</th>
-		<th>Proporcionarle a los usuarios las opciones de su necesidad</th>
+		<td>Proporcionarle a los usuarios las opciones de su necesidad</td>
 	</tr>
 	<tr>
 		<th>Método</th>
