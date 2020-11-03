@@ -93,7 +93,7 @@
 		<td>/Buscar</td>
 		<td>
 			{<br>
-				"busquda": string<br>
+				"busqueda": string<br>
 			}
 		</td>
 		<td>
@@ -104,7 +104,7 @@
 				"domiciliciario" String,</br>
 				"abarrote": String,</br>
 				"ciudad": String</br>
-			}
+			}<br>
 		</td>
 	</tr>
 </table>
