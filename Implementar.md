@@ -135,7 +135,9 @@
 		<td>
 			{<br>
 				"productos": String,</br>
-				"Código_de_Cupon_de_descuento": Int,</br>
+
+
+			        "Código_de_Cupon_de_descuento": Int,</br>
 				"abarrote": String</br>
 				
 			}<br>
