@@ -136,10 +136,8 @@
 			{<br>
 				"productos": String,<br>
 			        "Código_de_Cupon_de_descuento": Int,<br>
-				"abarrote": String<br>
+				"abarrote": String
 				
-			}<br>
-		</td>
-	</tr>
+			}
 </table>
 -productos: actualizacion de los productos
