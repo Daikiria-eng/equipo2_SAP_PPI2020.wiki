@@ -147,7 +147,7 @@
 	<tr>
 	<tr>
 		<th>Objetivo</th>
-		<td>Crear una lista de productos a comprar</td>
+		<td>Actualizar lista de productos a comprar</td>
 	</tr>
 	<tr>
 		<th>Método</th>
@@ -156,7 +156,7 @@
 		<th>Datos</th>
 	</tr>
 	<tr>
-		<td>POST</td>
+		<td>PUT</td>
 		<td>/Productos</td>
 		<td>
 			{<br>
