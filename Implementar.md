@@ -26,19 +26,86 @@
 		<td>POST</td>
 		<td>/Registrarse</td>
 		<td>
-			{
-				"Nombre": String,
-				"Correo": String,
-				"Barrio": String,
-				"Direccion": String
+			{<br>
+                               "code_user": String<br>
 			}
 		</td>
 		<td>
-			{
-				"vacio": vacio
+			{<br>			
+				"Nombre": String,<br>
+				"Correo": String,<br>
+				"Barrio": String,<br>
+				"Direccion": String<br>
 			}
 		</td>
 	</tr>
 </table>
--Abarrotero: direccion nombre
+<table>
+	<tr>
+		<th>Nombre</th>
+		<td>Actualizar información</td>
+	</tr>
+	<tr>
+		<th>Objetivo</th>
+		<td>Identificar los cambios en los usuarios, para hacer una correcta prestación del servicio</td>
+	</tr>
+	<tr>
+		<th>Metodo</th>
+		<th>URL</th>
+		<th>Parametros</th>
+		<th>Datos</th>
+	</tr>
+	<tr>
+		<td>PUT</td>
+		<td>/Usuario</td>
+		<td>
+			{<br>
+				"code_user": String
+			}
+		</td>
+		<td>
+			{<br>
+				"dirección": string,
+				"nombre": string,
+				"barrio": string,
+				"ciudad": string
+			}
+		</td>
+	</tr>
+</table>
+<table>
+	<tr>
+		<th>Nombre</th>
+		<td>Búsqueda</td>
+	<tr>
+	<tr>
+		<th>Objetivo</th>
+		<th>Proporcionarle a los usuarios las opciones de su necesidad</th>
+	</tr>
+	<tr>
+		<th>Método</th>
+		<th>URL</th>
+		<th>Parámetros</th>
+		<th>Datos</th>
+	</tr>
+	<tr>
+		<td>GET</td>
+		<td>/Buscar</td>
+		<td>
+			{<br>
+				"busquda": string<br>
+			}
+		</td>
+		<td>
+			{<br>
+				"nombre": String,</br>
+				"lugar": String,</br>
+				"direccion": String,</br>
+				"domiciliciario" String,</br>
+				"abarrote": String,</br>
+				"ciudad": String</br>
+			}
+		</td>
+	</tr>
+</table>
 -productos: actualizacion de los productos
