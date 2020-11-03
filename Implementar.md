@@ -171,4 +171,3 @@
 				
 			}
 </table>
--productos: actualizacion de los productos
