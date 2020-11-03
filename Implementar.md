@@ -108,4 +108,38 @@
 		</td>
 	</tr>
 </table>
+
+<table>
+	<tr>
+		<th>Nombre</th>
+		<td>Carritos</td>
+	<tr>
+	<tr>
+		<th>Objetivo</th>
+		<td>Crear una lista de productos a comprar</td>
+	</tr>
+	<tr>
+		<th>Método</th>
+		<th>URL</th>
+		<th>Parámetros</th>
+		<th>Datos</th>
+	</tr>
+	<tr>
+		<td>POST</td>
+		<td>/Productos</td>
+		<td>
+			{<br>
+				"Código_carrito": string<br>
+			}
+		</td>
+		<td>
+			{<br>
+				"productos": String,</br>
+				"Código_de_Cupon_de_descuento": Int,</br>
+				"abarrote": String</br>
+				
+			}<br>
+		</td>
+	</tr>
+</table>
 -productos: actualizacion de los productos
