@@ -159,15 +159,14 @@
 		<td>PUT</td>
 		<td>/Productos</td>
 		<td>
-			{<br>
-				"Código_carrito": string<br>
+			{<br>                                
+				"productos": String,<br>
+			        "Código_de_Cupon_de_descuento": Int,<br>
+				"abarrote": String
 			}
 		</td>
 		<td>
 			{<br>
-				"productos": String,<br>
-			        "Código_de_Cupon_de_descuento": Int,<br>
-				"abarrote": String
-				
+   	             "Código_carrito":string<br>				
 			}
 </table>
