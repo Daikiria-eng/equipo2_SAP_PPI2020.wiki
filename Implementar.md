@@ -26,17 +26,19 @@
 		<td>POST</td>
 		<td>/Registrarse</td>
 		<td>
-			{<br>
-                               "code_user": String<br>
-			}
-		</td>
-		<td>
+
 			{<br>			
 				"Nombre": String,<br>
 				"Correo": String,<br>
 				"Barrio": String,<br>
 				"Direccion": String<br>
 			}
+			}
+		</td>
+		<td>
+
+			{<br>
+                               "code_user": String<br>
 		</td>
 	</tr>
 </table>
